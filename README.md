@@ -15,3 +15,6 @@ https://zero-ahmed.github.io/repo/
 1. Copy new `.deb` files (`iphoneos-arm` and/or `iphoneos-arm64`) into `debs/`.
 2. Run `./update_repo.py` to regenerate `Packages`, `Packages.gz`, `Packages.bz2`, `Packages.xz`, and `Release`.
 3. Commit and push to `main`.
+
+## Support / Donations
+I'm not taking any donations for open-source stuff — I'm only available for hire. If you still want to donate, please donate to Gaza 🇵🇸
