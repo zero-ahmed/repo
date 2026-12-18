@@ -1,0 +1,19 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 148}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://zero-ahmed.github.io/repo/onehandplus.png",
+      "title": "OneHandPlus",
+      "package": "com.zeroahmed.onehandplus",
+      "hideShadow": false
+    },
+    {
+      "url": "https://zero-ahmed.github.io/repo/soniqmusic.png",
+      "title": "Soniq Music",
+      "package": "com.zeroahmed.soniqmusic",
+      "hideShadow": false
+    }
+  ]
+}

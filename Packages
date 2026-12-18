@@ -1,0 +1,80 @@
+Package: com.zeroahmed.onehandplus
+Name: OneHandPlus
+Description: Samsung One Hand Operation+ & Quick Tools sidebar for iOS (rootful & rootless): customizable edge handle, short/long 3-way gestures, adaptive seamless teardrop indicator, High Contrast & Auto B/W edge color modes, double-tap lock, per-gesture custom app launch, and Quick Tools popup.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Icon: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/depiction.json
+Depiction: https://github.com/zero-ahmed/OneHandPlus
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 512
+Filename: debs/com.zeroahmed.onehandplus_1.0.0_iphoneos-arm.deb
+Size: 53338
+MD5sum: 2caa929d9be506f407e57ca353ca1c92
+SHA1: 13d8a24664ac1364eb5ae37b36771f0185dfe220
+SHA256: 58f06c1e995aff5f54fd480ca68c13840414b5b28af52519124cbffa86261c12
+SHA512: f9bd82dac72ad4f4fd586d6367efac4b888c7fa8a75c3adc167943399dc96de515d2d75a3b97f93755f02435f9919a9c33376e9613aa318e101275dcaccf2030
+
+Package: com.zeroahmed.onehandplus
+Name: OneHandPlus
+Description: Samsung One Hand Operation+ & Quick Tools sidebar for iOS (rootful & rootless): customizable edge handle, short/long 3-way gestures, adaptive seamless teardrop indicator, High Contrast & Auto B/W edge color modes, double-tap lock, per-gesture custom app launch, and Quick Tools popup.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Icon: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/depiction.json
+Depiction: https://github.com/zero-ahmed/OneHandPlus
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 512
+Filename: debs/com.zeroahmed.onehandplus_1.0.0_iphoneos-arm64.deb
+Size: 53276
+MD5sum: 3f4a47ef25be7496b1bca720b8f7875a
+SHA1: e043029b0d5fb7142a7e3477befbf58faaf1db5b
+SHA256: e1cb49a13dbba264a7b41f538ad21711b6d8d2be94b6c17d68ee6e47cecfc00d
+SHA512: d33bf77e73172a3350e40be0e80880ab24c870b6f9fb3635f68a3823cbb42ab08d24a07414746570ca0f74bf55f6adfb42f75546922b2a3a9e4cf641b25e696b
+
+Package: com.zeroahmed.soniqmusic
+Name: Soniq Music
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets, and classic iOS 18 UI (Rootful & Rootless).
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Multimedia
+Depends: firmware (>= 16.0), uikittools
+Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
+Depiction: https://github.com/zero-ahmed/SoniqMusic
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 2208
+Filename: debs/com.zeroahmed.soniqmusic_1.0.0_iphoneos-arm.deb
+Size: 449980
+MD5sum: 376427413aa614eb29677ededb38da0d
+SHA1: 9f3f7e9299c7aed708002fe0ace90ec57ae066b9
+SHA256: 9304ee2a34a4bc8d42c8ba346514fc0936e504218aab9a8bd94ad440c2fe0dc5
+SHA512: d225771754b0e69d2fb7cdeaff4b074ea322447411af16d482a519348bd1d1aa618014ef891b0d2cdd14528b84057b7c1f4ccb9b1ca128066d477deef6b98d83
+
+Package: com.zeroahmed.soniqmusic
+Name: Soniq Music
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets, and classic iOS 18 UI (Rootful & Rootless).
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Multimedia
+Depends: firmware (>= 16.0), uikittools
+Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
+Depiction: https://github.com/zero-ahmed/SoniqMusic
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 2208
+Filename: debs/com.zeroahmed.soniqmusic_1.0.0_iphoneos-arm64.deb
+Size: 450016
+MD5sum: 1a2ac985bca6cf8eb201333ca7d24a43
+SHA1: 4c47e647eb5437d074b0df3c335b2cd055746e0a
+SHA256: 457035831fb83026d85ae4b2f461e4e6a83a7a51f40270266c0ef4dc97999d79
+SHA512: 9e0fac786d4e6100dd46ffe751ae27d2a0baad894e9999a557c6ba15d45d64eb585356f1466e87468468a420e57589b0923a70d4e330e344bee33aab6f96616f
+

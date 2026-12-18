@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zeroahmed's Repo</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f2f2f7;
+      --card: #ffffff;
+      --text: #111111;
+      --muted: #666670;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #0a84ff;
+      --pink: #ff2d55;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0c10;
+        --card: #1c1c22;
+        --text: #f5f5f7;
+        --muted: #a1a1aa;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 28px 16px 48px;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 22px;
+      text-align: center;
+    }
+    .hero img {
+      width: 78px;
+      height: 78px;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    }
+    h1 {
+      margin: 14px 0 6px;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .repo-url {
+      display: inline-block;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      margin-bottom: 18px;
+      word-break: break-all;
+    }
+    .btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      color: #fff;
+      background: var(--accent);
+      cursor: pointer;
+      border: none;
+    }
+    .btn.zebra { background: #2c2c34; }
+    .btn.cydia { background: #8e5a3c; }
+    .btn.copy { background: var(--pink); }
+    h2 {
+      margin: 26px 6px 12px;
+      font-size: 18px;
+    }
+    .pkg {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .pkg img {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+    .pkg h3 {
+      margin: 0 0 3px;
+      font-size: 16px;
+    }
+    .pkg p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-left: 6px;
+    }
+    .foot {
+      text-align: center;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .foot a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <img src="CydiaIcon.png" alt="zeroahmed's Repo">
+      <h1>zeroahmed's Repo</h1>
+      <p class="sub">Official Sileo, Zebra &amp; Cydia repository &bull; Rootful &amp; Rootless</p>
+      <div class="repo-url" id="repoUrl">https://zero-ahmed.github.io/repo/</div>
+      <div class="btns">
+        <a class="btn" href="sileo://source/https://zero-ahmed.github.io/repo/">Add to Sileo</a>
+        <a class="btn zebra" href="zbra://sources/add/https://zero-ahmed.github.io/repo/">Add to Zebra</a>
+        <a class="btn cydia" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://zero-ahmed.github.io/repo/">Add to Cydia</a>
+        <button class="btn copy" onclick="copyRepo(this)">Copy URL</button>
+      </div>
+    </div>
+
+    <h2>Available Packages</h2>
+    <div class="pkg">
+      <img src="onehandplus.png" alt="OneHandPlus">
+      <div>
+        <h3>OneHandPlus <span class="badge">v1.0.0</span></h3>
+        <p>Samsung One Hand Operation+ &amp; Quick Tools gesture sidebar for iOS 14+ (arm64 &amp; arm64e, Rootful &amp; Rootless).</p>
+      </div>
+    </div>
+    <div class="pkg">
+      <img src="soniqmusic.png" alt="Soniq Music">
+      <div>
+        <h3>Soniq Music <span class="badge">v1.0.0</span></h3>
+        <p>Offline multi-format music player with Samsung Music dynamic equalizer, audio extractor/trimmer, and Home/Lock Screen widgets (iOS 16+, Rootful &amp; Rootless).</p>
+      </div>
+    </div>
+
+    <div class="foot">
+      Source code on <a href="https://github.com/zero-ahmed">github.com/zero-ahmed</a>
+    </div>
+  </div>
+  <script>
+    function copyRepo(btn) {
+      const url = document.getElementById('repoUrl').textContent.trim();
+      navigator.clipboard.writeText(url).then(() => {
+        const old = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = old; }, 1500);
+      });
+    }
+  </script>
+</body>
+</html>

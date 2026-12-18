@@ -1,0 +1,23 @@
+Origin: zeroahmed's Repo
+Label: zeroahmed's Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Official Sileo, Zebra & Cydia repository for OneHandPlus, Soniq Music, and all tweaks/apps by zeroahmed (Rootful & Rootless).
+MD5Sum:
+ ad225d00a476deac169ad8ee3d1048b5     4624 Packages
+ c0816594f949f4bca9c71f0bb51a6038     1595 Packages.gz
+ 4900e051e84a43ec21c505cdaeca6142     1824 Packages.bz2
+ 97ab44a79bfce3e5ebe7d688f163607d     1596 Packages.xz
+SHA1:
+ a798692b3b37154a3c9707048f944ab790ff1dc8     4624 Packages
+ faa6673b2749456570bae9ae25dfec4ae20a26fe     1595 Packages.gz
+ 0c6bc1fd0b328b836707861b2acf699f58bfaebc     1824 Packages.bz2
+ debea0ad7ae16e1e777a50c6dde8599ff10b0a5a     1596 Packages.xz
+SHA256:
+ 10f4026bc09566042e7191986732f5b5ec47a4a80bd04d9a72fc32ef4315baef     4624 Packages
+ f18be1669ddb3b39f7541627773bf3094269c6aac56b6c6fca0ebffdcca28ade     1595 Packages.gz
+ bd007973c80815c617a6ddd9fca3de5e30da8489142cc26c662ccdc703b6c192     1824 Packages.bz2
+ 739c23cc86e1113dd8266e3c431ead11783e9eb170d8cd173b06e0377f3d2f9c     1596 Packages.xz
