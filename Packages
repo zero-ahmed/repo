@@ -1,80 +1,80 @@
 Package: com.zeroahmed.onehandplus
 Name: OneHandPlus
-Description: Samsung One Hand Operation+ & Quick Tools sidebar for iOS (rootful & rootless): customizable edge handle, short/long 3-way gestures, adaptive seamless teardrop indicator, High Contrast & Auto B/W edge color modes, double-tap lock, per-gesture custom app launch, and Quick Tools popup.
+Description: Samsung One Hand Operation+ & Quick Tools sidebar for iOS 9–16+ (64-bit arm64/arm64e, rootful & rootless): customizable edge handle, short/long 3-way gestures, adaptive seamless teardrop indicator, High Contrast & Auto B/W edge color modes, double-tap lock, per-gesture custom app launch, and Quick Tools popup.
 Maintainer: zeroahmed
 Author: zeroahmed
 Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 9.0)
 Icon: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/depiction.json
 Depiction: https://github.com/zero-ahmed/OneHandPlus
 Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 512
-Filename: debs/com.zeroahmed.onehandplus_1.0.0_iphoneos-arm.deb
-Size: 53338
-MD5sum: 2caa929d9be506f407e57ca353ca1c92
-SHA1: 13d8a24664ac1364eb5ae37b36771f0185dfe220
-SHA256: 58f06c1e995aff5f54fd480ca68c13840414b5b28af52519124cbffa86261c12
-SHA512: f9bd82dac72ad4f4fd586d6367efac4b888c7fa8a75c3adc167943399dc96de515d2d75a3b97f93755f02435f9919a9c33376e9613aa318e101275dcaccf2030
+Version: 1.0.1
+Installed-Size: 576
+Filename: debs/com.zeroahmed.onehandplus_1.0.1_iphoneos-arm.deb
+Size: 61812
+MD5sum: f3157b820ad617f29a129c79fa84880a
+SHA1: 000dc04c1f86952c474cade5a1a2c77bf87d2e02
+SHA256: 0d66663b454cb71833ef200af626df96b058e2d408ff5a8660f26ba939249d54
+SHA512: b3e306f22f71b16c19209e460251b33219e0a40066fbd813eaa578931e41e11456680d86aa3c7a62b8061d47576b394961af2328ccf52fb060dfe82447e9b0b1
 
 Package: com.zeroahmed.onehandplus
 Name: OneHandPlus
-Description: Samsung One Hand Operation+ & Quick Tools sidebar for iOS (rootful & rootless): customizable edge handle, short/long 3-way gestures, adaptive seamless teardrop indicator, High Contrast & Auto B/W edge color modes, double-tap lock, per-gesture custom app launch, and Quick Tools popup.
+Description: Samsung One Hand Operation+ & Quick Tools sidebar for iOS 9–16+ (64-bit arm64/arm64e, rootful & rootless): customizable edge handle, short/long 3-way gestures, adaptive seamless teardrop indicator, High Contrast & Auto B/W edge color modes, double-tap lock, per-gesture custom app launch, and Quick Tools popup.
 Maintainer: zeroahmed
 Author: zeroahmed
 Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 9.0)
 Icon: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/depiction.json
 Depiction: https://github.com/zero-ahmed/OneHandPlus
 Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 512
-Filename: debs/com.zeroahmed.onehandplus_1.0.0_iphoneos-arm64.deb
-Size: 53276
-MD5sum: 3f4a47ef25be7496b1bca720b8f7875a
-SHA1: e043029b0d5fb7142a7e3477befbf58faaf1db5b
-SHA256: e1cb49a13dbba264a7b41f538ad21711b6d8d2be94b6c17d68ee6e47cecfc00d
-SHA512: d33bf77e73172a3350e40be0e80880ab24c870b6f9fb3635f68a3823cbb42ab08d24a07414746570ca0f74bf55f6adfb42f75546922b2a3a9e4cf641b25e696b
+Version: 1.0.1
+Installed-Size: 576
+Filename: debs/com.zeroahmed.onehandplus_1.0.1_iphoneos-arm64.deb
+Size: 61724
+MD5sum: c660db1881357790cfea94d265379009
+SHA1: 352f476755471f4d112ea5adceeba30b081a8e7c
+SHA256: b9c421f7db2d3f002490fd6a4ca298e8652d9e5ebdff18cc8b4ac3d5e59d5cce
+SHA512: 5a32a77498bad8fb8529ef37ba826ddf29c51830d2b4d96436e0e68d3d43513799676f986e9918d20dc827e9380a740555fb93515d8cb5cc67edcc7ed6acd0c4
 
 Package: com.zeroahmed.soniqmusic
 Name: Soniq Music
-Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets, and classic iOS 18 UI (Rootful & Rootless).
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
 Maintainer: zeroahmed
 Author: zeroahmed
 Section: Multimedia
-Depends: firmware (>= 16.0), uikittools
+Depends: firmware (>= 9.0), uikittools
 Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
 Depiction: https://github.com/zero-ahmed/SoniqMusic
 Architecture: iphoneos-arm
-Version: 1.0.0
-Installed-Size: 2208
-Filename: debs/com.zeroahmed.soniqmusic_1.0.0_iphoneos-arm.deb
-Size: 449980
-MD5sum: 376427413aa614eb29677ededb38da0d
-SHA1: 9f3f7e9299c7aed708002fe0ace90ec57ae066b9
-SHA256: 9304ee2a34a4bc8d42c8ba346514fc0936e504218aab9a8bd94ad440c2fe0dc5
-SHA512: d225771754b0e69d2fb7cdeaff4b074ea322447411af16d482a519348bd1d1aa618014ef891b0d2cdd14528b84057b7c1f4ccb9b1ca128066d477deef6b98d83
+Version: 1.0.1
+Installed-Size: 2472
+Filename: debs/com.zeroahmed.soniqmusic_1.0.1_iphoneos-arm.deb
+Size: 486666
+MD5sum: 8bd702c261601826abafc236d1eebd60
+SHA1: b4155674e93809fe131ea7476027434a43c40d9f
+SHA256: 70a4bb69a2c5730087b111f27dd1f37aa810ab82d4c464e50bdb5e32abc7ccaa
+SHA512: 2e9337de4f1ccbe992cd3382f00945d4cf9df6c52b383c7af8a4425392b4b104b27869f1b0373adb05c9767b7156462d4fccec7cc63a32f0632bda906c955b59
 
 Package: com.zeroahmed.soniqmusic
 Name: Soniq Music
-Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets, and classic iOS 18 UI (Rootful & Rootless).
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
 Maintainer: zeroahmed
 Author: zeroahmed
 Section: Multimedia
-Depends: firmware (>= 16.0), uikittools
+Depends: firmware (>= 9.0), uikittools
 Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
 Depiction: https://github.com/zero-ahmed/SoniqMusic
 Architecture: iphoneos-arm64
-Version: 1.0.0
-Installed-Size: 2208
-Filename: debs/com.zeroahmed.soniqmusic_1.0.0_iphoneos-arm64.deb
-Size: 450016
-MD5sum: 1a2ac985bca6cf8eb201333ca7d24a43
-SHA1: 4c47e647eb5437d074b0df3c335b2cd055746e0a
-SHA256: 457035831fb83026d85ae4b2f461e4e6a83a7a51f40270266c0ef4dc97999d79
-SHA512: 9e0fac786d4e6100dd46ffe751ae27d2a0baad894e9999a557c6ba15d45d64eb585356f1466e87468468a420e57589b0923a70d4e330e344bee33aab6f96616f
+Version: 1.0.1
+Installed-Size: 2472
+Filename: debs/com.zeroahmed.soniqmusic_1.0.1_iphoneos-arm64.deb
+Size: 486856
+MD5sum: 0231c36d1c789568aae88ca5658beb86
+SHA1: 8d9f91ee4ab71882c92d32ba4bf8f7f3400e81ea
+SHA256: c0516712ffe2d8d7bb6d6848f1140866c8afb899ace10bdeaace08b64cd79da3
+SHA512: 029bfb1a6b9842789815872e97397b8bd91fc357cce2a065229a6e7f321dfff3ae6e799fe8e0371afb05ccf463c80bfd1746664ad7eaf9320b2372b5de27b37f
 
