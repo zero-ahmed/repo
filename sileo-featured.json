@@ -14,6 +14,12 @@
       "title": "Soniq Music",
       "package": "com.zeroahmed.soniqmusic",
       "hideShadow": false
+    },
+    {
+      "url": "https://zero-ahmed.github.io/repo/pixelos16.png",
+      "title": "PixelOS 16",
+      "package": "com.zeroahmed.pixelos16",
+      "hideShadow": false
     }
   ]
 }
