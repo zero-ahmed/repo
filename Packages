@@ -78,6 +78,46 @@ SHA1: 02c9dc2bd8ea1534d6e2ba731c91aa1651d2e9a8
 SHA256: 8810c06cf3421b6476226f73cd6d5a54dc49187b41fe977b0f1aeeef047f7d73
 SHA512: 908604e8b9a3ca5a0909e880dc0de596050e76393aae652958524d0299767ed3b72475dfcf250ab150fb11307bbb98b08849a430dbddf316b3a4a5778dd5973d
 
+Package: com.zeroahmed.pixelos16
+Name: PixelOS 16
+Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and bundled LineageOS wallpapers. Icons decoupled into a separate package.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/PixelOS16
+Architecture: iphoneos-arm
+Version: 1.0.3
+Installed-Size: 7712
+Filename: debs/com.zeroahmed.pixelos16_1.0.3_iphoneos-arm.deb
+Size: 7255048
+MD5sum: b816dd3450aa10d3501d5c6fbb2a72e3
+SHA1: 71e354f25d2db723df6adbdeddf2d8ecc3744517
+SHA256: d28eb823dc501be6c531bad1378aedb3582909f8eb434c627568e4fa8d3910d5
+SHA512: 46d5e4c34c098ee331a7724c47c881e86671de2d733a4d8dea564b961faada31dfc5aed801c14c273bac59f3535162c1d585cc2a21c4eb09c0656275ab012586
+
+Package: com.zeroahmed.pixelos16
+Name: PixelOS 16
+Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and bundled LineageOS wallpapers. Icons decoupled into a separate package.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/PixelOS16
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Installed-Size: 7708
+Filename: debs/com.zeroahmed.pixelos16_1.0.3_iphoneos-arm64.deb
+Size: 7255024
+MD5sum: 2a3eb4af65e8e01f192208357823b72d
+SHA1: 9f1f578d8dc87f702e0b07bba9223fd6deb7ce3f
+SHA256: d3deb9f655344a724b5d05bf9f2b8e44dcb7da72217feb3730d79e493b8f811d
+SHA512: 5cd81169c6ae03e259d367ab360bbdf5cbd46d641703e0533f4e0862b50ab92440e5b1cc9ba09d93db7e801c96d10aa9bebd50ba5b8a507e2c4da57809fb7590
+
 Package: com.zeroahmed.soniqmusic
 Name: Soniq Music
 Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
