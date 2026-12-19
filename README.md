@@ -8,7 +8,7 @@ https://zero-ahmed.github.io/repo/
 ```
 
 ## Included Packages
-- **OneHandPlus** (`com.zeroahmed.onehandplus` v1.0.1, iOS 9.0+ 64-bit) — [Source](https://github.com/zero-ahmed/OneHandPlus)
+- **OneHandPlus** (`com.zeroahmed.onehandplus` v1.0.2, iOS 9.0+ 64-bit) — [Source](https://github.com/zero-ahmed/OneHandPlus)
 - **Soniq Music** (`com.zeroahmed.soniqmusic` v1.0.1, iOS 9.0+ 64-bit; widgets iOS 14+/16+) — [Source](https://github.com/zero-ahmed/SoniqMusic)
 
 ## Updating with New Releases

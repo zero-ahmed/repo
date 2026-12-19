@@ -9,14 +9,14 @@ Icon: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/depiction.json
 Depiction: https://github.com/zero-ahmed/OneHandPlus
 Architecture: iphoneos-arm
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 576
-Filename: debs/com.zeroahmed.onehandplus_1.0.1_iphoneos-arm.deb
-Size: 61812
-MD5sum: f3157b820ad617f29a129c79fa84880a
-SHA1: 000dc04c1f86952c474cade5a1a2c77bf87d2e02
-SHA256: 0d66663b454cb71833ef200af626df96b058e2d408ff5a8660f26ba939249d54
-SHA512: b3e306f22f71b16c19209e460251b33219e0a40066fbd813eaa578931e41e11456680d86aa3c7a62b8061d47576b394961af2328ccf52fb060dfe82447e9b0b1
+Filename: debs/com.zeroahmed.onehandplus_1.0.2_iphoneos-arm.deb
+Size: 62046
+MD5sum: 84029fdfa2986387639dc81152e8d3d1
+SHA1: 52cbef8272bb2a9305522fc74057fcedfab01146
+SHA256: 7b3c6185276456b140c2ab3277b5c380e85c354fc37b100413657f9943b54caf
+SHA512: 0615504d9982c08dea3f0ff8cf425210e62583a3c8f1ce3797da0863e171d3e0f5438aecec6837b71446e8c3730bf5d15f3a40cc588fd22373fc0d7ca12575a3
 
 Package: com.zeroahmed.onehandplus
 Name: OneHandPlus
@@ -29,14 +29,14 @@ Icon: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OneHandPlus/main/depiction.json
 Depiction: https://github.com/zero-ahmed/OneHandPlus
 Architecture: iphoneos-arm64
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 576
-Filename: debs/com.zeroahmed.onehandplus_1.0.1_iphoneos-arm64.deb
-Size: 61724
-MD5sum: c660db1881357790cfea94d265379009
-SHA1: 352f476755471f4d112ea5adceeba30b081a8e7c
-SHA256: b9c421f7db2d3f002490fd6a4ca298e8652d9e5ebdff18cc8b4ac3d5e59d5cce
-SHA512: 5a32a77498bad8fb8529ef37ba826ddf29c51830d2b4d96436e0e68d3d43513799676f986e9918d20dc827e9380a740555fb93515d8cb5cc67edcc7ed6acd0c4
+Filename: debs/com.zeroahmed.onehandplus_1.0.2_iphoneos-arm64.deb
+Size: 62220
+MD5sum: 7e316160ad1138f5362771cf307ab549
+SHA1: 175d44ebf693fe858793e9656b21fe80350c2014
+SHA256: 377ecebe974e099e82a8b66a001843060073d7d5d1917b2ee97bc5adfab3bda4
+SHA512: 71045a9da8ad33599ec951278e480200e3570c1629bbad9a6a4b44605fc942453bd3e619ee497b2d4eabe7739261f0e25b2a8aad6ae39d41cdc192677fdafcdb
 
 Package: com.zeroahmed.soniqmusic
 Name: Soniq Music
