@@ -49,14 +49,14 @@ Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
 Depiction: https://github.com/zero-ahmed/PixelOS16
 Architecture: iphoneos-arm
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 7708
-Filename: debs/com.zeroahmed.pixelos16_1.0.1_iphoneos-arm.deb
-Size: 7254214
-MD5sum: 743fa9aabf4b535d88362e59a3d5020f
-SHA1: 72ff5d2da4817c620853424b252853a3b1aae883
-SHA256: c72d548e55305354f18ca9e9de3b4391e7b9489c15d65bce22b954196a290ce6
-SHA512: 65e399c5f75274ab683035a2476a8e5c4ea0d6cb301713acbfe9aac4db177f507c980575933d6df9be335d9a3d75c6f123273d9ee166b7dfdd9ca6b19c164480
+Filename: debs/com.zeroahmed.pixelos16_1.0.2_iphoneos-arm.deb
+Size: 7254312
+MD5sum: c2d2bacb7d380d95f90ad8434526c4be
+SHA1: 918f548d2566017889bf0d3e5f3e5193d9ed0122
+SHA256: ec948b4db36fc6aa7f4361053f4259378b0ec096066710e7c0743c158af6143e
+SHA512: 6b0fed0bd81086b538fdfc580a9538eeb48d09961de28782b4ae39d1b66182bdc20da20646cb7a0335832f6a0de12cc0f438aa3f7ae2e5ee0e834f8feaf37f5f
 
 Package: com.zeroahmed.pixelos16
 Name: PixelOS 16
@@ -69,14 +69,14 @@ Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
 Depiction: https://github.com/zero-ahmed/PixelOS16
 Architecture: iphoneos-arm64
-Version: 1.0.1
+Version: 1.0.2
 Installed-Size: 7704
-Filename: debs/com.zeroahmed.pixelos16_1.0.1_iphoneos-arm64.deb
-Size: 7254290
-MD5sum: d008bfcca2b95c2ebb19ac7c5d8b549f
-SHA1: 3bd5faccbd80b98158b64004e2b5b61240f27954
-SHA256: 1ad9a01579309131fcc33c2c7fbc069622d3b932cd74c9b49626bc5104437132
-SHA512: 67edba00502b5a196a49eef30d82e58fd504cf57cb096334712a4adb824a51edc450e65ae443dd00c64725cd1278de541cd78d1e08872c6f8c33ba1b9e26db62
+Filename: debs/com.zeroahmed.pixelos16_1.0.2_iphoneos-arm64.deb
+Size: 7254374
+MD5sum: 3db1ce86933d5a9941135530429449e9
+SHA1: 02c9dc2bd8ea1534d6e2ba731c91aa1651d2e9a8
+SHA256: 8810c06cf3421b6476226f73cd6d5a54dc49187b41fe977b0f1aeeef047f7d73
+SHA512: 908604e8b9a3ca5a0909e880dc0de596050e76393aae652958524d0299767ed3b72475dfcf250ab150fb11307bbb98b08849a430dbddf316b3a4a5778dd5973d
 
 Package: com.zeroahmed.soniqmusic
 Name: Soniq Music
