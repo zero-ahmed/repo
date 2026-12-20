@@ -114,6 +114,44 @@ SHA1: 175d44ebf693fe858793e9656b21fe80350c2014
 SHA256: 377ecebe974e099e82a8b66a001843060073d7d5d1917b2ee97bc5adfab3bda4
 SHA512: 71045a9da8ad33599ec951278e480200e3570c1629bbad9a6a4b44605fc942453bd3e619ee497b2d4eabe7739261f0e25b2a8aad6ae39d41cdc192677fdafcdb
 
+Package: com.zeroahmed.oxygenos14icons
+Name: OxygenOS 14 Icons
+Description: OnePlus OxygenOS 14 square icon theme for SnowBoard (Rootful & Rootless). Disables both Calendar date/day overlay and Clock live hands for clean static icons. App Store kept stock; 3rd-party apps left untouched.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Themes
+Depends: com.spark.snowboard
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OxygenOS14Icons/main/depiction.json
+Depiction: https://github.com/zero-ahmed/OxygenOS14Icons
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 668
+Filename: debs/com.zeroahmed.oxygenos14icons_1.0.0_iphoneos-arm.deb
+Size: 477746
+MD5sum: 40b3345eb9278338f84272f5e3de5016
+SHA1: 69021765226e41930abc45c10e0312b62b67d8ae
+SHA256: 52cbbe266a015d585e14eeaca75556ced9ccf81236da5390390aa4a1ecaae644
+SHA512: 7021ace4ec24d094c68e6bf0f632a83041b1863375afe4767d8e4ca148bed9c7917ee5ddf73dd46f67287cfa532951d5238c4a4a6d0a9a02c247954e413720e0
+
+Package: com.zeroahmed.oxygenos14icons
+Name: OxygenOS 14 Icons
+Description: OnePlus OxygenOS 14 square icon theme for SnowBoard (Rootful & Rootless). Disables both Calendar date/day overlay and Clock live hands for clean static icons. App Store kept stock; 3rd-party apps left untouched.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Themes
+Depends: com.spark.snowboard
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OxygenOS14Icons/main/depiction.json
+Depiction: https://github.com/zero-ahmed/OxygenOS14Icons
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 668
+Filename: debs/com.zeroahmed.oxygenos14icons_1.0.0_iphoneos-arm64.deb
+Size: 477790
+MD5sum: 56288601e538a73ce2c82ba0a535f18e
+SHA1: e1009b7c26cd58fd8738d67d92affb11332b9ad2
+SHA256: a5c9d5e0a34644961c91d64d0c916586b401832aa796349a8b79a235a8b01682
+SHA512: 0275986e63af76441d71464fb0bcc199f5af43ab8a36e71aa8ff20ad49d22847747d624aba19931c5dce073150aa993b1029df0bf105b5a178436a191442fda9
+
 Package: com.zeroahmed.pixelos16
 Name: PixelOS 16
 Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and custom HSB/spectrum accent color picker. Lightweight build without bundled wallpapers or icons.
