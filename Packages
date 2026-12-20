@@ -1,3 +1,41 @@
+Package: com.zeroahmed.little16
+Name: Little16 Plus
+Description: Configurable fork of Michael Melita's Little16 for iOS 15–16+ (Rootful & Rootless). Adds full Settings pane for iPhone X gestures, home bar visibility, iPad/iPhone X status bar, customizable Lock Screen quick actions & offsets, configurable iPad floating dock, rounded switcher cards, and Taptic feedback.
+Maintainer: zeroahmed
+Author: michaelmelita1, zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 15.0)
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/Little16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/Little16
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 196
+Filename: debs/com.zeroahmed.little16_1.0.0_iphoneos-arm.deb
+Size: 13284
+MD5sum: 57b3247decfcb1e6778f2cd865b9d6bc
+SHA1: 7cf1c7255eb16eae6671a2df7fb87f929fbae411
+SHA256: 2ab7a490f2eb29df4d8b95e97955860d817f605623d20a6a56758ff640301fd1
+SHA512: 5f5175ca03cd8690e664834c3d2d595012ce52eb753468621433024c27e7d2bee11eac70dc7fa68fdaca6aa15953d994f4ce685c013bcc64262b9f84f3413f61
+
+Package: com.zeroahmed.little16
+Name: Little16 Plus
+Description: Configurable fork of Michael Melita's Little16 for iOS 15–16+ (Rootful & Rootless). Adds full Settings pane for iPhone X gestures, home bar visibility, iPad/iPhone X status bar, customizable Lock Screen quick actions & offsets, configurable iPad floating dock, rounded switcher cards, and Taptic feedback.
+Maintainer: zeroahmed
+Author: michaelmelita1, zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 15.0)
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/Little16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/Little16
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 196
+Filename: debs/com.zeroahmed.little16_1.0.0_iphoneos-arm64.deb
+Size: 13300
+MD5sum: c6c404182786484a4b611f66c612d42d
+SHA1: 11e1331f94fa3620f8cc778b7496cd970b28f543
+SHA256: e772ee7f3a2848dcb9d1ca4bb11da4dfbbbfd78dbdb8a34f785f9ff4cba28d5f
+SHA512: 314f7d18f208da81ef86fc460d75afb55de43784ab8ced115362ca087b171a3d07854b4d8d52ca907857ff1230c81ce3a8c7bcfb2ff7be052b1576a217dc4801
+
 Package: com.zeroahmed.onehandplus
 Name: OneHandPlus
 Description: Samsung One Hand Operation+ & Quick Tools sidebar for iOS 9–16+ (64-bit arm64/arm64e, rootful & rootless): customizable edge handle, short/long 3-way gestures, adaptive seamless teardrop indicator, High Contrast & Auto B/W edge color modes, double-tap lock, per-gesture custom app launch, and Quick Tools popup.
