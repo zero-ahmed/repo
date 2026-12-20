@@ -11,7 +11,7 @@ https://zero-ahmed.github.io/repo/
 - **OneHandPlus** (`com.zeroahmed.onehandplus` v1.0.2, iOS 9.0+ 64-bit) — [Source](https://github.com/zero-ahmed/OneHandPlus)
 - **Soniq Music** (`com.zeroahmed.soniqmusic` v1.0.1, iOS 9.0+ 64-bit; widgets iOS 14+/16+) — [Source](https://github.com/zero-ahmed/SoniqMusic)
 - **PixelOS 16** (`com.zeroahmed.pixelos16` v1.0.10, iOS 14.0+ arm64) — [Source](https://github.com/zero-ahmed/PixelOS16)
-- **Little16 Plus** (`com.zeroahmed.little16` v1.1.1, iOS 15.0+ arm64) — [Source](https://github.com/zero-ahmed/Little16)
+- **Little16 Plus** (`com.zeroahmed.little16` v1.1.2, iOS 15.0+ arm64) — [Source](https://github.com/zero-ahmed/Little16)
 
 ## Updating with New Releases
 1. Copy new `.deb` files (`iphoneos-arm` and/or `iphoneos-arm64`) into `debs/`.

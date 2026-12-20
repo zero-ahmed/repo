@@ -8,44 +8,6 @@ Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>=
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/Little16/main/depiction.json
 Depiction: https://github.com/zero-ahmed/Little16
 Architecture: iphoneos-arm
-Version: 1.1.0
-Installed-Size: 240
-Filename: debs/com.zeroahmed.little16_1.1.0_iphoneos-arm.deb
-Size: 27476
-MD5sum: cb7e3a267e3e512a2c31b3044c62c6ac
-SHA1: 2430c4ff1bd1e5a1537a63143085c96b55c218dc
-SHA256: 89a1e698f1c993f256086b389577f64f2a8f783bbc355d8d08d73342990666b4
-SHA512: 0d828e9d7dff8e2485382432d9155af971351d4ce00e5898d90306a221c93ab63d04c5fd4d6192267ccb50b0749b11ad45df95e371d01201a38fdf593597255b
-
-Package: com.zeroahmed.little16
-Name: Little16 Plus
-Description: Configurable fork of Michael Melita's Little16 for iOS 15–16+ (Rootful & Rootless). Adds full Settings pane for iPhone X gestures, home bar visibility, iPad/iPhone X status bar, customizable Lock Screen quick actions & offsets, configurable iPad floating dock, rounded switcher cards, and Taptic feedback.
-Maintainer: zeroahmed
-Author: michaelmelita1, zeroahmed
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 15.0)
-SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/Little16/main/depiction.json
-Depiction: https://github.com/zero-ahmed/Little16
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Installed-Size: 240
-Filename: debs/com.zeroahmed.little16_1.1.0_iphoneos-arm64.deb
-Size: 27490
-MD5sum: b792f906c4885e830ddf3af176ef2736
-SHA1: 2c4bf2af892f8dfe11072da4ea07611fdeac4d80
-SHA256: 1dba042b928cde2e05212f7604838628087db96f962f95dcb827f4089ecddc32
-SHA512: fd5da4ca626b0d822ddd92c86bac5f96ebc75f235a65fbc271765c62d2ec67c5a6cb08b44c5b1afe3ad03e4f46ae87cf315e176704560a520c964339500d6d1d
-
-Package: com.zeroahmed.little16
-Name: Little16 Plus
-Description: Configurable fork of Michael Melita's Little16 for iOS 15–16+ (Rootful & Rootless). Adds full Settings pane for iPhone X gestures, home bar visibility, iPad/iPhone X status bar, customizable Lock Screen quick actions & offsets, configurable iPad floating dock, rounded switcher cards, and Taptic feedback.
-Maintainer: zeroahmed
-Author: michaelmelita1, zeroahmed
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 15.0)
-SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/Little16/main/depiction.json
-Depiction: https://github.com/zero-ahmed/Little16
-Architecture: iphoneos-arm
 Version: 1.1.1
 Installed-Size: 240
 Filename: debs/com.zeroahmed.little16_1.1.1_iphoneos-arm.deb
@@ -73,6 +35,44 @@ MD5sum: 269d9f901549f08a649f79ccc9e09448
 SHA1: ff34fb3db3fd0358eccf66ef3752ad0f3658c743
 SHA256: 2ec7a0b2df6a35ffa82bfdbb9626c61ff34cf9d135e2e43e58e486910fb60ad3
 SHA512: d19d71b022a301be947a41009811eef7b4cb68c528c10c210653bdbe4f592b73d8156bb1acf9c4909258acfba3f117392eb694d5f33fd5dfe27df9d3f4c29ed1
+
+Package: com.zeroahmed.little16
+Name: Little16 Plus
+Description: Configurable fork of Michael Melita's Little16 for iOS 15–16+ (Rootful & Rootless). Adds full Settings pane for iPhone X gestures, home bar visibility, iPad/iPhone X status bar, customizable Lock Screen quick actions & offsets, configurable iPad floating dock, rounded switcher cards, and Taptic feedback.
+Maintainer: zeroahmed
+Author: michaelmelita1, zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 15.0)
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/Little16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/Little16
+Architecture: iphoneos-arm
+Version: 1.1.2
+Installed-Size: 256
+Filename: debs/com.zeroahmed.little16_1.1.2_iphoneos-arm.deb
+Size: 31848
+MD5sum: 95c1d7e01319a090fb5ce9537ae9c865
+SHA1: bc44a23a10621821538aa6092d0622d1aafeace0
+SHA256: a96e83717fe56c27114e02cf30696ce39ad2a4c9b1949da6c549c2cab7677a8e
+SHA512: 45d1f9d56f8f93f01d5bb2134cf78ed87ec14ca949c0a2b2f823fd5fe3c51cce9e39106ac7759cffe2e39d8969b5ea17bdb563861b2acb116d7e76601a1a2c9c
+
+Package: com.zeroahmed.little16
+Name: Little16 Plus
+Description: Configurable fork of Michael Melita's Little16 for iOS 15–16+ (Rootful & Rootless). Adds full Settings pane for iPhone X gestures, home bar visibility, iPad/iPhone X status bar, customizable Lock Screen quick actions & offsets, configurable iPad floating dock, rounded switcher cards, and Taptic feedback.
+Maintainer: zeroahmed
+Author: michaelmelita1, zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 15.0)
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/Little16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/Little16
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Installed-Size: 256
+Filename: debs/com.zeroahmed.little16_1.1.2_iphoneos-arm64.deb
+Size: 31834
+MD5sum: 7e16986a01fc3f835bc0315f08c33f16
+SHA1: ddb8621d414f4198cd22c771bece660d24ef744c
+SHA256: 68ddf414a62b665bc056bf811df8005f28f17d24a3a03658abd143c2267a4da1
+SHA512: f12bc4401d95f854806ef4f21d23c835d3bef0c73ad6edcb9c6fcc5ff1bfe266d15280149de6f133335563afc2c0054b3eb56aab13b4b3035d0d0db2425ba44a
 
 Package: com.zeroahmed.onehandplus
 Name: OneHandPlus
