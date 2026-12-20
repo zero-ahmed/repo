@@ -1,3 +1,35 @@
+Package: com.zeroahmed.gcamjb
+Name: GCamJB
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Computational GCam-style pro photo & cinema video camera for jailbroken iPhone 7/8/X (HDR+, HDRNet, ZSL, 24fps 180-deg shutter, manual overrides)
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Utilities
+Depends: firmware (>= 14.0)
+Filename: debs/com.zeroahmed.gcamjb_0.1.0_iphoneos-arm.deb
+Size: 159768
+MD5sum: 26fb28bbc98b4b269edaa67b41229443
+SHA1: 2d7d3a0634115e97ce4bc23a7bce6190815b9d3a
+SHA256: e47844de139b1128ce9c1851f4d1d1709a29b7344530470841f2aa3838339a16
+SHA512: d0e19846652249bea960c5c2c5c88d01841da160fa51a910418f5106c6034e5d37384c6fbb8f8b29ded6519669211637366c0048be9e6c15f5b2d73dbf1adf3c
+
+Package: com.zeroahmed.gcamjb
+Name: GCamJB
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Computational GCam-style pro photo & cinema video camera for jailbroken iPhone 7/8/X (HDR+, HDRNet, ZSL, 24fps 180-deg shutter, manual overrides)
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Utilities
+Depends: firmware (>= 14.0)
+Filename: debs/com.zeroahmed.gcamjb_0.1.0_iphoneos-arm64.deb
+Size: 159776
+MD5sum: 3854c1f1dbaa9ab48e9eb43dfae067db
+SHA1: 4079d5ef23267fe2ed27e9bf19b296b3a8512f86
+SHA256: 6212973b9ad48c69b612c8edab0fccddb52a87a6af1427ab9a39b449d04fce3b
+SHA512: dcb35b4590e0033cfb2a03acb6bcefda9a1c9e90817e913b8e77dc05b89b6b5a2f952aa5a5a8e47f1c5dcd7b70e46801829b72e9c2e1a11075e196ebf81b9b84
+
 Package: com.zeroahmed.little16
 Name: Little16 Plus
 Description: Configurable fork of Michael Melita's Little16 for iOS 15–16+ (Rootful & Rootless). Adds full Settings pane for iPhone X gestures, home bar visibility, iPad/iPhone X status bar, customizable Lock Screen quick actions & offsets, configurable iPad floating dock, rounded switcher cards, and Taptic feedback.
