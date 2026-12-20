@@ -1,34 +1,34 @@
 Package: com.zeroahmed.gcamjb
 Name: GCamJB
-Version: 0.1.1
+Version: 0.2.0
 Architecture: iphoneos-arm
 Description: Computational GCam-style pro photo & cinema video camera for jailbroken iPhone 7/8/X (HDR+, HDRNet, ZSL, 24fps 180-deg shutter, manual overrides)
 Maintainer: zeroahmed
 Author: zeroahmed
 Section: Utilities
 Depends: firmware (>= 14.0)
-Filename: debs/com.zeroahmed.gcamjb_0.1.1_iphoneos-arm.deb
-Size: 256798
-MD5sum: 5dcb51d98611c9801e9e6fdb80b05eca
-SHA1: f02a2dd9ab67bcd424002500e531a940333e2c5a
-SHA256: b8a972248b2c062df1496b4b758dad631575fc6a68b67ac4a1d6b472797b3f9e
-SHA512: 4ae70f48ad9506ba5d1a2d13bdfcd1c3c53d5f816db700778d896d128183586847d6e7cb92107c0f89d86dcc6d11dc25eb632be7f7236d79d71b32ae96b8f36e
+Filename: debs/com.zeroahmed.gcamjb_0.2.0_iphoneos-arm.deb
+Size: 263116
+MD5sum: f919fd899ffb6c3476181311d28c750e
+SHA1: e481c9789072739203d6bdbadf076dfad4995b91
+SHA256: 8fa0a2b0a5a06e0473fcb09e4aaf43a9459397886f5968f65f986cd69030c011
+SHA512: 35ec0469b9eb90d0c0c8cd7a1191c1dc3bbeba5ec1cfd0ed9fcdb63ca0e4718da835bb1930ca448100459315a9af77265af99f973a23b42e8830fee5206f37e2
 
 Package: com.zeroahmed.gcamjb
 Name: GCamJB
-Version: 0.1.1
+Version: 0.2.0
 Architecture: iphoneos-arm64
 Description: Computational GCam-style pro photo & cinema video camera for jailbroken iPhone 7/8/X (HDR+, HDRNet, ZSL, 24fps 180-deg shutter, manual overrides)
 Maintainer: zeroahmed
 Author: zeroahmed
 Section: Utilities
 Depends: firmware (>= 14.0)
-Filename: debs/com.zeroahmed.gcamjb_0.1.1_iphoneos-arm64.deb
-Size: 256640
-MD5sum: 081196c0f62b9a718df2a26ff05347d2
-SHA1: c71ad40abf71ddc2b554a296d5b0b3b9d8105ed0
-SHA256: f8c533be4f9b10438bcba4881da077ffd079214b9b56bd6475b0357c44c211b6
-SHA512: ccfa63ca219db7c3b356fcead993b1ee3f3e0f2510b9c4886d9c753fd8cf3e304c95ff36062ce8a1b0e2a59e75e9d40fa3b2d7d1255f9f3d357223facfd9189c
+Filename: debs/com.zeroahmed.gcamjb_0.2.0_iphoneos-arm64.deb
+Size: 262908
+MD5sum: fce46535ec0491cdf8e4e8c8196812ae
+SHA1: 91c25fe353eb447d6ba859deb794cba8820b4c4a
+SHA256: 103f3f2d50db5084c49c899228f1afdfb3c69b76c7aac1a15d9ab9df9bb69208
+SHA512: da75efa1df4eff0149de9520dbd28ecbf710596017e92d3849f0cba3dc7fbb83e6389233b292065f27f144cb5cd0ba51dcef9763a19dbca22d3ad09383b1fac2
 
 Package: com.zeroahmed.little16
 Name: Little16 Plus
