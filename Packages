@@ -40,46 +40,6 @@ SHA512: 71045a9da8ad33599ec951278e480200e3570c1629bbad9a6a4b44605fc942453bd3e619
 
 Package: com.zeroahmed.pixelos16
 Name: PixelOS 16
-Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and bundled LineageOS wallpapers. Icons decoupled into a separate package.
-Maintainer: zeroahmed
-Author: zeroahmed
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
-Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
-SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
-Depiction: https://github.com/zero-ahmed/PixelOS16
-Architecture: iphoneos-arm
-Version: 1.0.7
-Installed-Size: 7712
-Filename: debs/com.zeroahmed.pixelos16_1.0.7_iphoneos-arm.deb
-Size: 7256906
-MD5sum: 211b88ad648c09e37b4010c49566e6dd
-SHA1: 709a6b8e61edba8cb30d831f7a2f24f04adcd96c
-SHA256: b97d666ca5633fce194f21ad7d6be77035ee4976f56e6d30f78c82d728e6aeae
-SHA512: 7f090381f3c7e216b990d0feb93ad191349fcd0dab405149285e0794b2e34da489a2cf01588a5b2d11f02d19d595137822bd7924990ec665d78893a1562e2872
-
-Package: com.zeroahmed.pixelos16
-Name: PixelOS 16
-Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and bundled LineageOS wallpapers. Icons decoupled into a separate package.
-Maintainer: zeroahmed
-Author: zeroahmed
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
-Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
-SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
-Depiction: https://github.com/zero-ahmed/PixelOS16
-Architecture: iphoneos-arm64
-Version: 1.0.7
-Installed-Size: 7708
-Filename: debs/com.zeroahmed.pixelos16_1.0.7_iphoneos-arm64.deb
-Size: 7256932
-MD5sum: 8b7098754940a4b52ceadfff4ad01b04
-SHA1: 24d17563d13235936535d67c7c8de1a64b084f61
-SHA256: 597c03a680323b208837aabdc2ccd5248925e40d88a86346297c5a104de0eec6
-SHA512: 5a683ab921024acaeb0732b805a3add523135fb3edb29544e57346be23de2ae60de10a1ee8af4e19722b708280cdf269c18893c8454fe00277bf2392df22b9cd
-
-Package: com.zeroahmed.pixelos16
-Name: PixelOS 16
 Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and Monet accent colors. Lightweight build without bundled wallpapers or icons.
 Maintainer: zeroahmed
 Author: zeroahmed
@@ -117,6 +77,46 @@ MD5sum: e27223ef883a11f3b28d5d63dd800f9d
 SHA1: b0ed2f3da246b4586aae985150e4bc1abea0bd77
 SHA256: 970bcce19ca47b9d3356c869c8e61745686b9c1d1b02168cc7511fe063094bcf
 SHA512: 039d6b67dc8c3ec3a3c5f06c254f905b30db1712530c6c58bf8cc2fa7a2b0da76defe232f6a0926f6f9da8869a2a767803b92469f2225cf957d3d057bbb915c7
+
+Package: com.zeroahmed.pixelos16
+Name: PixelOS 16
+Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and custom HSB/spectrum accent color picker. Lightweight build without bundled wallpapers or icons.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/PixelOS16
+Architecture: iphoneos-arm
+Version: 1.0.9
+Installed-Size: 228
+Filename: debs/com.zeroahmed.pixelos16_1.0.9_iphoneos-arm.deb
+Size: 22328
+MD5sum: d0cf3adc10484d27b5352671d18fc695
+SHA1: 32f22514ac32d4ea41cfb8978c62a5bd5700ce33
+SHA256: a4654108d8c80299ba5409b4241772df65def6655ccd122f1e39692220b85ed5
+SHA512: eb777e451f284b111c2858f5c639d8f8445edecb1df337fdf2d1a8fbb15b3cc5e4abb45c4fbfa7c9dd1b44018fa65b4b90d183cc53fc0acaf58666e3aab449a4
+
+Package: com.zeroahmed.pixelos16
+Name: PixelOS 16
+Description: PixelOS / LineageOS Quick Settings Control Center & Taptic Engine haptics for iOS 14–16+ (Rootful & Rootless). Pill QS tiles with inverted torch-style monochrome state, circular QS & volume HUD sliders, QS header, and custom HSB/spectrum accent color picker. Lightweight build without bundled wallpapers or icons.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader, firmware (>= 14.0)
+Icon: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/PixelOS16/main/depiction.json
+Depiction: https://github.com/zero-ahmed/PixelOS16
+Architecture: iphoneos-arm64
+Version: 1.0.9
+Installed-Size: 228
+Filename: debs/com.zeroahmed.pixelos16_1.0.9_iphoneos-arm64.deb
+Size: 22308
+MD5sum: 594515a2eda93e94efdf4c081bebb09b
+SHA1: cceb6084ae1baf5fb32b66f10611a3376924763b
+SHA256: ff7547c6a7fbdaa73276e488dc9761ad7f5548154f24a9dc9fdfc425ce6db97c
+SHA512: 6028cf2dfa90c52cda6da6eaa6b39faf294334406c3a668ef00dfa247fe8fbd8e7bde1b7c21b118b43f8bd1ec7e5a335e7e485c05beb1303186b6722727fc75f
 
 Package: com.zeroahmed.soniqmusic
 Name: Soniq Music
