@@ -304,3 +304,43 @@ SHA1: 8d9f91ee4ab71882c92d32ba4bf8f7f3400e81ea
 SHA256: c0516712ffe2d8d7bb6d6848f1140866c8afb899ace10bdeaace08b64cd79da3
 SHA512: 029bfb1a6b9842789815872e97397b8bd91fc357cce2a065229a6e7f321dfff3ae6e799fe8e0371afb05ccf463c80bfd1746664ad7eaf9320b2372b5de27b37f
 
+Package: com.zeroahmed.soniqmusic
+Name: Soniq Music
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Multimedia
+Depends: firmware (>= 9.0), uikittools
+Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
+Depiction: https://github.com/zero-ahmed/SoniqMusic
+Architecture: iphoneos-arm
+Version: 1.1.0
+Installed-Size: 2588
+Filename: debs/com.zeroahmed.soniqmusic_1.1.0_iphoneos-arm.deb
+Size: 517680
+MD5sum: 4ebfe870ecd9926b13adf4f462bae6bc
+SHA1: eee88ba3c3a5ce71c06872bbd6fdefcbd4f2925f
+SHA256: 9bc7e09560709768589a0d75319b80fd29a150075ab5d6f5b1c38eb2e841e6e3
+SHA512: 57c822abec27b8c09ee3af3aa6d56525051895fe11c5d1b05875f947f0cc739ac363627b342bb1e9dbaff04662620de080329963ddbaa19efef8f53d4cecb072
+
+Package: com.zeroahmed.soniqmusic
+Name: Soniq Music
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Multimedia
+Depends: firmware (>= 9.0), uikittools
+Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
+Depiction: https://github.com/zero-ahmed/SoniqMusic
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 2588
+Filename: debs/com.zeroahmed.soniqmusic_1.1.0_iphoneos-arm64.deb
+Size: 517790
+MD5sum: 8dbe2a2107f1575ec0dca465afa2a34a
+SHA1: 9183ef6cd2919ef2f91ccdc3644e686683db247e
+SHA256: 7bf950eb6e94c95bcb19be5418c825cb016618df916742051fb76031c9a9eb06
+SHA512: 54d71d7c9ab50026cc706ea481f2d53f59683bb99b1f08b8f220ec8aa675eddef4ee19b5d444126da7a42535924fbfd1ec1cfd5805a6cf5f1e53b1f731aa5bef
+
