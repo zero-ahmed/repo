@@ -9,7 +9,7 @@ https://zero-ahmed.github.io/repo/
 
 ## Included Packages
 - **OneHandPlus** (`com.zeroahmed.onehandplus` v1.0.2, iOS 9.0+ 64-bit) — [Source](https://github.com/zero-ahmed/OneHandPlus)
-- **Soniq Music** (`com.zeroahmed.soniqmusic` v1.1.0, iOS 9.0+ 64-bit; widgets iOS 14+/16+) — [Source](https://github.com/zero-ahmed/SoniqMusic)
+- **Soniq Music** (`com.zeroahmed.soniqmusic` v1.1.1, iOS 9.0+ 64-bit; widgets iOS 14+/16+) — [Source](https://github.com/zero-ahmed/SoniqMusic)
 - **PixelOS 16** (`com.zeroahmed.pixelos16` v1.0.10, iOS 14.0+ arm64) — [Source](https://github.com/zero-ahmed/PixelOS16)
 - **Little16 Plus** (`com.zeroahmed.little16` v1.1.2, iOS 15.0+ arm64) — [Source](https://github.com/zero-ahmed/Little16)
 - **OxygenOS 14 Icons** (`com.zeroahmed.oxygenos14icons` v1.0.0, SnowBoard) — [Source](https://github.com/zero-ahmed/OxygenOS14Icons)

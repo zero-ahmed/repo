@@ -275,46 +275,6 @@ Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
 SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
 Depiction: https://github.com/zero-ahmed/SoniqMusic
 Architecture: iphoneos-arm
-Version: 1.0.1
-Installed-Size: 2472
-Filename: debs/com.zeroahmed.soniqmusic_1.0.1_iphoneos-arm.deb
-Size: 486666
-MD5sum: 8bd702c261601826abafc236d1eebd60
-SHA1: b4155674e93809fe131ea7476027434a43c40d9f
-SHA256: 70a4bb69a2c5730087b111f27dd1f37aa810ab82d4c464e50bdb5e32abc7ccaa
-SHA512: 2e9337de4f1ccbe992cd3382f00945d4cf9df6c52b383c7af8a4425392b4b104b27869f1b0373adb05c9767b7156462d4fccec7cc63a32f0632bda906c955b59
-
-Package: com.zeroahmed.soniqmusic
-Name: Soniq Music
-Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
-Maintainer: zeroahmed
-Author: zeroahmed
-Section: Multimedia
-Depends: firmware (>= 9.0), uikittools
-Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
-SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
-Depiction: https://github.com/zero-ahmed/SoniqMusic
-Architecture: iphoneos-arm64
-Version: 1.0.1
-Installed-Size: 2472
-Filename: debs/com.zeroahmed.soniqmusic_1.0.1_iphoneos-arm64.deb
-Size: 486856
-MD5sum: 0231c36d1c789568aae88ca5658beb86
-SHA1: 8d9f91ee4ab71882c92d32ba4bf8f7f3400e81ea
-SHA256: c0516712ffe2d8d7bb6d6848f1140866c8afb899ace10bdeaace08b64cd79da3
-SHA512: 029bfb1a6b9842789815872e97397b8bd91fc357cce2a065229a6e7f321dfff3ae6e799fe8e0371afb05ccf463c80bfd1746664ad7eaf9320b2372b5de27b37f
-
-Package: com.zeroahmed.soniqmusic
-Name: Soniq Music
-Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
-Maintainer: zeroahmed
-Author: zeroahmed
-Section: Multimedia
-Depends: firmware (>= 9.0), uikittools
-Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
-SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
-Depiction: https://github.com/zero-ahmed/SoniqMusic
-Architecture: iphoneos-arm
 Version: 1.1.0
 Installed-Size: 2588
 Filename: debs/com.zeroahmed.soniqmusic_1.1.0_iphoneos-arm.deb
@@ -343,4 +303,46 @@ MD5sum: 8dbe2a2107f1575ec0dca465afa2a34a
 SHA1: 9183ef6cd2919ef2f91ccdc3644e686683db247e
 SHA256: 7bf950eb6e94c95bcb19be5418c825cb016618df916742051fb76031c9a9eb06
 SHA512: 54d71d7c9ab50026cc706ea481f2d53f59683bb99b1f08b8f220ec8aa675eddef4ee19b5d444126da7a42535924fbfd1ec1cfd5805a6cf5f1e53b1f731aa5bef
+
+Package: com.zeroahmed.soniqmusic
+Name: Soniq Music
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Multimedia
+Depends: firmware (>= 9.0), uikittools
+Recommends: mobilesubstrate (>= 0.9.5000) | ellekit
+Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
+Depiction: https://github.com/zero-ahmed/SoniqMusic
+Architecture: iphoneos-arm
+Version: 1.1.1
+Installed-Size: 2848
+Filename: debs/com.zeroahmed.soniqmusic_1.1.1_iphoneos-arm.deb
+Size: 539458
+MD5sum: ceecedd900f65d1395feefbed36dcee9
+SHA1: 99ebf1d7871a68cc55b1851833267e67ffdec2ea
+SHA256: 20b630eae05704462a86cefee0bfc1b324a4ad2bdd72089b7a9a5b4f709648c1
+SHA512: 099278c26abf7499a64371e104e08178888dc9b775d822bdfa32a2ab6daa2068d32d9d1418a1cf077f66614a3a074f4ff135765aa5f07e21a35e847c07b52606
+
+Package: com.zeroahmed.soniqmusic
+Name: Soniq Music
+Description: Offline multi-format music player (MP3, FLAC, WAV, OGG, M4A, ALAC) for iOS 9–16+ (64-bit arm64/arm64e, Rootful & Rootless) powered by miniaudio + Accelerate FFT, featuring Samsung Music dynamic ambient background equalizer, 10-band EQ + Smart 150% Volume Booster, Caffeine mode, video-to-audio extraction & trimming, Home/Lock Screen widgets (iOS 14+/16+), and classic iOS 18 UI.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Multimedia
+Depends: firmware (>= 9.0), uikittools
+Recommends: mobilesubstrate (>= 0.9.5000) | ellekit
+Icon: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/icon.png
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/SoniqMusic/main/depiction.json
+Depiction: https://github.com/zero-ahmed/SoniqMusic
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Installed-Size: 2848
+Filename: debs/com.zeroahmed.soniqmusic_1.1.1_iphoneos-arm64.deb
+Size: 538832
+MD5sum: fe1917ad5fc28c99a548d9f7959f4f1a
+SHA1: 472d6f383e5d4fef40e9837b876e3faa1570062a
+SHA256: 7cce31f1585318e42797b3862cddf7cd3c98caac58bbbaf82dd26b8c87c98fd6
+SHA512: 3422961ca16ba4145aa84fd4e2f652f9a1edca3f69a30a67ee5693256a2e4d14774d33c1871f42938c1c0446b5d7d5fb6c0c45878309f23854dae5c2a79d3942
 
